@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    width: 100vw;
+    height: 100vh;
+    background-image: url(pedes.jpeg);
+    background-position: bottom;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-content {
+    margin-bottom: 150px;
+    color: whitesmoke;
+    text-align: center;
+}
+
+.header-content h2 {
+    font-size: 7vmin;
+    color: aliceblue;
+}
+
+.line {
+    width: 150px;
+    height: 4px;
+    background: red;
+    margin: 10px auto;
+    border-radius: 5px;
+}
+
+.header-content h1 {
+    font-size: 5vmin;
+    margin-right: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.rir {
+    text-align: center;
+    padding: 50px;
+    color: blue;
+}
+
+.lol {
+    text-align: center;
+    padding: 20px;
+}
+
+.kol {
+    text-align: center;
+}
+
+.kol h1 {
+    padding: 30px;
+}
+
+.kol p {
+    padding: 10px;
+    font-size: 3vmin;
+}
+
+.kol img {
+    margin: 20px;
+}
+
+.ctn {
+    padding: 8px 15px;
+    background: rgb(0, 102, 255);
+    border-radius: 30px;
+    color: wheat;
+    text-align: center;
+    margin: 30px;
+}
